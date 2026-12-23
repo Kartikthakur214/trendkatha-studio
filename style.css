@@ -1,0 +1,32 @@
+*{box-sizing:border-box}
+:root{--ink:#15273a;--paper:#faf7ef;--red:#ab3924;--line:#d7d4ca;--green:#00665d}
+body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.65 system-ui,sans-serif}
+a{color:var(--green);text-underline-offset:4px}a:hover{color:var(--red)}
+header,footer,main{width:min(1120px,90%);margin:auto}
+header,footer,nav,.brand{display:flex;align-items:center;gap:1.35rem;flex-wrap:wrap}
+header,footer{justify-content:space-between;padding:24px 0;border-bottom:1px solid var(--line)}
+.brand{font-weight:800;letter-spacing:-.035em;font-size:1.2rem;gap:10px}
+nav a,.brand{text-decoration:none;color:inherit}
+nav,footer{font-size:.91rem;font-weight:600}
+[aria-current]{color:var(--red);text-decoration:underline}
+footer{border-top:1px solid var(--line);border-bottom:0;margin-top:72px;padding:28px 0 48px}
+.hero{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:6%;padding:64px 0}
+.art{display:block;width:100%;border-radius:28px}
+h1,h2,h3{line-height:1.1;letter-spacing:-.035em;text-wrap:balance}
+h1{font:normal clamp(3rem,6vw,5.25rem)/1.03 Georgia,serif;letter-spacing:-.055em;margin:20px 0}
+em{color:var(--red)}
+.kicker{color:var(--red);font-size:.77rem;font-weight:750;letter-spacing:.13em;text-transform:uppercase}
+.lead{font-size:1.18rem;max-width:48ch}
+.button{background:var(--ink);color:white;font-weight:650;display:inline-block;padding:12px 22px;border-radius:32px;text-decoration:none;margin-top:10px}
+.button:hover{background:var(--green);color:white}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;border-top:1px solid var(--line);padding:36px 0}
+.steps h2{font-size:1.45rem}
+.steps p{margin-bottom:0}
+.note{background:#e5efe9;border-radius:20px;padding:clamp(1.4rem,4vw,3rem)}
+.note h2{margin-top:0}
+.note p:last-child{margin-bottom:0}
+article{max-width:735px;margin:60px auto}
+article h1{font-size:clamp(2.6rem,7vw,4.4rem)}
+article h2{font-size:1.45rem;margin:2em 0 .6em}
+article li{margin:.6em 0}
+@media(max-width:780px){.hero,.steps{grid-template-columns:1fr;gap:24px}.hero{padding:36px 0}.art{max-width:470px;margin:auto}nav{gap:16px}header{gap:12px}article{margin:36px auto}footer{margin-top:42px}}
